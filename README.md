@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-preview-F4B740?style=for-the-badge&labelColor=0B0B0E" alt="Status: preview" />
-  <img src="https://img.shields.io/badge/platform-Windows-E53945?style=for-the-badge&labelColor=0B0B0E&logo=windows&logoColor=white" alt="Platform: Windows" />
-  <img src="https://img.shields.io/badge/built%20with-.NET-E53945?style=for-the-badge&labelColor=0B0B0E&logo=dotnet&logoColor=white" alt="Built with .NET" />
-  <img src="https://img.shields.io/badge/for-FiveM%20%C2%B7%20VMP-E53945?style=for-the-badge&labelColor=0B0B0E" alt="For FiveM and VMP" />
+  <img src="https://img.shields.io/badge/status-preview-FFB84D?style=for-the-badge&labelColor=0B0B0E" alt="Status: preview" />
+  <img src="https://img.shields.io/badge/platform-Windows-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=windows&logoColor=white" alt="Platform: Windows" />
+  <img src="https://img.shields.io/badge/built%20with-.NET-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=dotnet&logoColor=white" alt="Built with .NET" />
+  <img src="https://img.shields.io/badge/for-FiveM%20%C2%B7%20VMP-FFB84D?style=for-the-badge&labelColor=0B0B0E" alt="For FiveM and VMP" />
 </p>
 
 <p align="center">
@@ -264,10 +264,10 @@ Development happens in a private repository. This public repository is a product
 ## 📬 Contact
 
 <p align="center">
-  <a href="https://github.com/solarstudio-ir/SOLAR-Studio"><img src="https://img.shields.io/badge/Website-aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://t.me/SOLAR Studio"><img src="https://img.shields.io/badge/Telegram-@SOLAR Studio-E53945?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-E53945?style=for-the-badge&labelColor=0B0B0E&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Instagram-@aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://github.com/solarstudio-ir/SOLAR-Studio"><img src="https://img.shields.io/badge/Website-aluradev.ir-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/SOLAR Studio"><img src="https://img.shields.io/badge/Telegram-@SOLAR Studio-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Instagram-@aluradev.ir-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 - **Developer:** [SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio) · [GitHub](https://github.com/aluradev-ir)
