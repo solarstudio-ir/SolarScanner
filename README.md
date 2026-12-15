@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="SOLAR Scanner — Consent-first security analysis for FiveM & VMP roleplay communities" width="100%" />
+  <img src="assets/solar-scanner-banner.svg" alt="SOLAR Scanner — Consent-first security analysis for FiveM & VMP roleplay communities" width="100%" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## 🔎 Overview
 
-**SOLAR Scanner** is a security investigation platform being developed by [SOLAR Studio](https://aluradev.ir) for **FiveM** and **VMP** roleplay communities. It gives server teams a structured way to review technical indicators and submitted reports — **without turning scanner output into an automatic ban decision.**
+**SOLAR Scanner** is a security investigation platform being developed by [SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio) for **FiveM** and **VMP** roleplay communities. It gives server teams a structured way to review technical indicators and submitted reports — **without turning scanner output into an automatic ban decision.**
 
 Most anti-cheat tools work silently and decide for you. SOLAR Scanner takes the opposite approach:
 
@@ -39,12 +39,12 @@ This repository is the **public product showcase**. It contains product informat
 ## 🧩 Product components
 
 <p align="center">
-  <img src="assets/components.png" alt="Product components: Master Admin, Scanner Manager, Scanner Checker and SOLAR Central API" width="100%" />
+  <img src="assets/solar-scanner-components.svg" alt="Product components: Master Admin, Scanner Manager, Scanner Checker and SOLAR Central API" width="100%" />
 </p>
 
 | Component | Who uses it | Purpose |
 | --- | --- | --- |
-| **SOLAR Master Admin** | Alura team | Internal administration for organizations, licenses, and administrative operations. |
+| **SOLAR Master Admin** | SOLAR Studio team | Internal administration for organizations, licenses, and administrative operations. |
 | **SOLAR Scanner Manager** | Server owners & admins | Manage members and devices, create scan sessions, and review reports. |
 | **SOLAR Scanner Checker** | Players | Review the requested scope, explicitly consent, and select Lua files for local analysis. |
 | **SOLAR Central API** | All official clients | Authentication, licensing, session lifecycle, organization boundaries, and report workflows. |
@@ -52,7 +52,7 @@ This repository is the **public product showcase**. It contains product informat
 ## 🔄 How a scan session works
 
 <p align="center">
-  <img src="assets/flow.png" alt="Scan session flow: create session, review scope, consent, local analysis, optional submission, human review" width="100%" />
+  <img src="assets/solar-scanner-flow.svg" alt="Scan session flow: create session, review scope, consent, local analysis, optional submission, human review" width="100%" />
 </p>
 
 1. An organization administrator creates a **time-limited, one-time** scan session.
@@ -184,7 +184,7 @@ Development happens in a private repository. This public repository is a product
 
 ## 🇮🇷 معرفی فارسی
 
-**SOLAR Scanner** یک پلتفرم بررسی امنیتی است که تیم [SOLAR Studio](https://aluradev.ir) برای جامعه‌ی سرورهای رول‌پلی **FiveM** و **VMP** در حال توسعه‌ی آن است. هدف آن این است که تیم مدیریت سرور بتواند شواهد فنی و گزارش‌ها را به‌شکل منظم بررسی کند — **بدون اینکه خروجی اسکنر خودکار به بن شدن بازیکن منجر شود.**
+**SOLAR Scanner** یک پلتفرم بررسی امنیتی است که تیم [SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio) برای جامعه‌ی سرورهای رول‌پلی **FiveM** و **VMP** در حال توسعه‌ی آن است. هدف آن این است که تیم مدیریت سرور بتواند شواهد فنی و گزارش‌ها را به‌شکل منظم بررسی کند — **بدون اینکه خروجی اسکنر خودکار به بن شدن بازیکن منجر شود.**
 
 بیشتر ابزارهای ضدتقلب بی‌صدا کار می‌کنند و خودشان تصمیم می‌گیرند. SOLAR Scanner برعکس عمل می‌کند:
 
@@ -264,13 +264,13 @@ Development happens in a private repository. This public repository is a product
 ## 📬 Contact
 
 <p align="center">
-  <a href="https://aluradev.ir"><img src="https://img.shields.io/badge/Website-aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://github.com/solarstudio-ir/SOLAR-Studio"><img src="https://img.shields.io/badge/Website-aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://t.me/SOLAR Studio"><img src="https://img.shields.io/badge/Telegram-@SOLAR Studio-E53945?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-E53945?style=for-the-badge&labelColor=0B0B0E&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Instagram-@aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-- **Developer:** [SOLAR Studio](https://aluradev.ir) · [GitHub](https://github.com/aluradev-ir)
+- **Developer:** [SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio) · [GitHub](https://github.com/aluradev-ir)
 - **Security issues:** please report privately — see the [Security Policy](https://github.com/aluradev-ir/.github/blob/main/SECURITY.md).
 - **Private development repository:** not linked publicly.
 
