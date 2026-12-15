@@ -265,7 +265,7 @@ Development happens in a private repository. This public repository is a product
 
 <p align="center">
   <a href="https://github.com/solarstudio-ir/SOLAR-Studio"><img src="https://img.shields.io/badge/SOLAR-Studio-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="SOLAR Studio GitHub" /></a>
-  <a href="https://t.me/SOLAR Studio"><img src="https://img.shields.io/badge/Telegram-@SOLAR Studio-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/AluraDev"><img src="https://img.shields.io/badge/Legacy-Telegram-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Legacy-Instagram-FFB84D?style=for-the-badge&labelColor=0B0B0E&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
