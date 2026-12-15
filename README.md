@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Alura Scanner — Consent-first security analysis for FiveM & VMP roleplay communities" width="100%" />
+  <img src="assets/banner.png" alt="SOLAR Scanner — Consent-first security analysis for FiveM & VMP roleplay communities" width="100%" />
 </p>
 
 <p align="center">
@@ -23,9 +23,9 @@
 
 ## 🔎 Overview
 
-**Alura Scanner** is a security investigation platform being developed by [AluraDev](https://aluradev.ir) for **FiveM** and **VMP** roleplay communities. It gives server teams a structured way to review technical indicators and submitted reports — **without turning scanner output into an automatic ban decision.**
+**SOLAR Scanner** is a security investigation platform being developed by [SOLAR Studio](https://aluradev.ir) for **FiveM** and **VMP** roleplay communities. It gives server teams a structured way to review technical indicators and submitted reports — **without turning scanner output into an automatic ban decision.**
 
-Most anti-cheat tools work silently and decide for you. Alura Scanner takes the opposite approach:
+Most anti-cheat tools work silently and decide for you. SOLAR Scanner takes the opposite approach:
 
 - **The player is asked first.** Nothing is analyzed until the player has seen the scope and agreed.
 - **Findings are evidence, not verdicts.** Results explain *why* something was flagged so a person can judge it.
@@ -39,15 +39,15 @@ This repository is the **public product showcase**. It contains product informat
 ## 🧩 Product components
 
 <p align="center">
-  <img src="assets/components.png" alt="Product components: Master Admin, Scanner Manager, Scanner Checker and Alura Central API" width="100%" />
+  <img src="assets/components.png" alt="Product components: Master Admin, Scanner Manager, Scanner Checker and SOLAR Central API" width="100%" />
 </p>
 
 | Component | Who uses it | Purpose |
 | --- | --- | --- |
-| **Alura Master Admin** | Alura team | Internal administration for organizations, licenses, and administrative operations. |
-| **Alura Scanner Manager** | Server owners & admins | Manage members and devices, create scan sessions, and review reports. |
-| **Alura Scanner Checker** | Players | Review the requested scope, explicitly consent, and select Lua files for local analysis. |
-| **Alura Central API** | All official clients | Authentication, licensing, session lifecycle, organization boundaries, and report workflows. |
+| **SOLAR Master Admin** | Alura team | Internal administration for organizations, licenses, and administrative operations. |
+| **SOLAR Scanner Manager** | Server owners & admins | Manage members and devices, create scan sessions, and review reports. |
+| **SOLAR Scanner Checker** | Players | Review the requested scope, explicitly consent, and select Lua files for local analysis. |
+| **SOLAR Central API** | All official clients | Authentication, licensing, session lifecycle, organization boundaries, and report workflows. |
 
 ## 🔄 How a scan session works
 
@@ -149,7 +149,7 @@ Authentic screenshots of the desktop applications will be added here after the p
 ## ❓ FAQ
 
 <details>
-<summary><b>Does Alura Scanner ban players automatically?</b></summary>
+<summary><b>Does SOLAR Scanner ban players automatically?</b></summary>
 <br/>
 No. Scanner output is evidence for a human reviewer. Decisions are made by the server's authorized staff.
 </details>
@@ -169,7 +169,7 @@ No. The player must open the Checker, review the scope, and explicitly consent b
 <details>
 <summary><b>Can I download it now?</b></summary>
 <br/>
-Not yet. Alura Scanner is in active development and this page is not a download page. Follow our channels below for release news.
+Not yet. SOLAR Scanner is in active development and this page is not a download page. Follow our channels below for release news.
 </details>
 
 <details>
@@ -184,9 +184,9 @@ Development happens in a private repository. This public repository is a product
 
 ## 🇮🇷 معرفی فارسی
 
-**Alura Scanner** یک پلتفرم بررسی امنیتی است که تیم [AluraDev](https://aluradev.ir) برای جامعه‌ی سرورهای رول‌پلی **FiveM** و **VMP** در حال توسعه‌ی آن است. هدف آن این است که تیم مدیریت سرور بتواند شواهد فنی و گزارش‌ها را به‌شکل منظم بررسی کند — **بدون اینکه خروجی اسکنر خودکار به بن شدن بازیکن منجر شود.**
+**SOLAR Scanner** یک پلتفرم بررسی امنیتی است که تیم [SOLAR Studio](https://aluradev.ir) برای جامعه‌ی سرورهای رول‌پلی **FiveM** و **VMP** در حال توسعه‌ی آن است. هدف آن این است که تیم مدیریت سرور بتواند شواهد فنی و گزارش‌ها را به‌شکل منظم بررسی کند — **بدون اینکه خروجی اسکنر خودکار به بن شدن بازیکن منجر شود.**
 
-بیشتر ابزارهای ضدتقلب بی‌صدا کار می‌کنند و خودشان تصمیم می‌گیرند. Alura Scanner برعکس عمل می‌کند:
+بیشتر ابزارهای ضدتقلب بی‌صدا کار می‌کنند و خودشان تصمیم می‌گیرند. SOLAR Scanner برعکس عمل می‌کند:
 
 - **اول از بازیکن اجازه گرفته می‌شود.** تا بازیکن محدوده‌ی بررسی را نبیند و تأیید نکند، هیچ تحلیلی انجام نمی‌شود.
 - **نتایج، شاهد هستند نه حکم.** خروجی توضیح می‌دهد *چرا* چیزی مشکوک است تا یک انسان درباره‌اش قضاوت کند.
@@ -201,10 +201,10 @@ Development happens in a private repository. This public repository is a product
 
 | بخش | کاربر | کاربرد |
 | --- | --- | --- |
-| **Alura Master Admin** | تیم Alura | مدیریت داخلی سازمان‌ها، لایسنس‌ها و عملیات مدیریتی |
-| **Alura Scanner Manager** | مالکان و ادمین‌های سرور | مدیریت اعضا و دستگاه‌ها، ساخت جلسه‌ی اسکن و بررسی گزارش‌ها |
-| **Alura Scanner Checker** | بازیکنان | دیدن محدوده‌ی بررسی، اعلام رضایت و انتخاب فایل‌های Lua برای تحلیل محلی |
-| **Alura Central API** | همه‌ی برنامه‌های رسمی | احراز هویت، لایسنس، چرخه‌ی جلسات، جداسازی سازمان‌ها و گزارش‌ها |
+| **SOLAR Master Admin** | تیم Alura | مدیریت داخلی سازمان‌ها، لایسنس‌ها و عملیات مدیریتی |
+| **SOLAR Scanner Manager** | مالکان و ادمین‌های سرور | مدیریت اعضا و دستگاه‌ها، ساخت جلسه‌ی اسکن و بررسی گزارش‌ها |
+| **SOLAR Scanner Checker** | بازیکنان | دیدن محدوده‌ی بررسی، اعلام رضایت و انتخاب فایل‌های Lua برای تحلیل محلی |
+| **SOLAR Central API** | همه‌ی برنامه‌های رسمی | احراز هویت، لایسنس، چرخه‌ی جلسات، جداسازی سازمان‌ها و گزارش‌ها |
 
 ### 🔄 یک جلسه‌ی اسکن چطور انجام می‌شود
 
@@ -265,17 +265,17 @@ Development happens in a private repository. This public repository is a product
 
 <p align="center">
   <a href="https://aluradev.ir"><img src="https://img.shields.io/badge/Website-aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://t.me/AluraDev"><img src="https://img.shields.io/badge/Telegram-@AluraDev-E53945?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/SOLAR Studio"><img src="https://img.shields.io/badge/Telegram-@SOLAR Studio-E53945?style=for-the-badge&labelColor=0B0B0E&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/Discord-Join-E53945?style=for-the-badge&labelColor=0B0B0E&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://instagram.com/aluradev.ir"><img src="https://img.shields.io/badge/Instagram-@aluradev.ir-E53945?style=for-the-badge&labelColor=0B0B0E&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-- **Developer:** [AluraDev](https://aluradev.ir) · [GitHub](https://github.com/aluradev-ir)
+- **Developer:** [SOLAR Studio](https://aluradev.ir) · [GitHub](https://github.com/aluradev-ir)
 - **Security issues:** please report privately — see the [Security Policy](https://github.com/aluradev-ir/.github/blob/main/SECURITY.md).
 - **Private development repository:** not linked publicly.
 
 ---
 
 <p align="center">
-  <sub>© AluraDev. Alura Scanner is an actively developed product. Images on this page are explanatory graphics, not product screenshots.</sub>
+  <sub>© SOLAR Studio. SOLAR Scanner is an actively developed product. Images on this page are explanatory graphics, not product screenshots.</sub>
 </p>
